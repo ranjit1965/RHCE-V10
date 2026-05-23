@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>g.Tt9IWKa3JAVVWABV$notes</title>
+<meta name="generator" content="Etherpad"/>
+<meta name="author" content="Etherpad"/>
+<meta name="changedby" content="Etherpad"/>
+<meta charset="utf-8"/>
+<style>
+ol {
+  counter-reset: item;
+}
+
+ol > li {
+  counter-increment: item;
+}
+
+ol ol > li {
+  display: block;
+}
+
+ol > li {
+  display: block;
+}
+
+ol > li:before {
+  content: counters(item, ".") ". ";
+}
+
+ol ol > li:before {
+  content: counters(item, ".") ". ";
+  margin-left: -20px;
+}
+
+ul.indent {
+  list-style-type: none;
+}
+
+body{background-color:yellow}
+</style>
+</head>
+<body>
+setup<br>
+<ul class="bullet">
+<li>clone &#x2F; open project folder</li><li>install ansible &amp; devcontainers extension</li><li>devcontainers settings<ul class="bullet"><li>podman-compose</li><li>podman</ul><li>ansible ext settings<ul class="bullet"><li>enable linting</li><li>enable execution environment</li><li>change EE Image</li><li>pull policy</li><li>argument -&gt; --tls-verify=false</ul><li>ansible extension<ul class="bullet"><li>create devcontainers</li><li>select downstream</li><li>save</ul><li>.devcontainers<ul class="bullet"><li>podman<ul class="bullet"><li>devcontainers.json</li><li>change url to dev-tools image</ul></li></ul><li>close & reopen visual studio code </li><li>open vscode -----> bottom right click  reopen container </li><li>create files<ul class="bullet"><li>ansible-navigator - important<ul class="bullet"><li>pull argument<ul class="bullet"><li>&quot;--tls-verify=false&quot;</ul></li></ul><li>playbook</li><li>inventory</li><li>ansible.cfg</ul></li></ul>&#8203;<br>
+</body>
+</html>

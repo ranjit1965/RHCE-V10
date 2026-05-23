@@ -1,0 +1,8 @@
+navigator   -------------> 48 
+
+utility.lab.example.com:5000/ansible-automation-platform-25/ee-supported-rhel8:latest ----> execution env
+
+utility.lab.example.com:5000/ansible-automation-platform-25/ansible-dev-tools-rhel8:latest ----> dev image	
+
+ansible ext ----------> workspace
+dev-container ---------> user
